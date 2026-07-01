@@ -1,0 +1,6 @@
+גרסאות קודמות/
+node_modules/
+.env
+__pycache__/
+.netlify/
+.venv/
