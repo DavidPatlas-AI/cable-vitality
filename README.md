@@ -1,13 +1,28 @@
-# CableVitality — drone & cable physics simulation | סימולציית רחפנים
+<div align="center">
 
-## עברית
+# CableVitality — סימולציית רחפנים וכבלים
 
-סימולציית פיזיקה של כבלים ורחפנים בדפדפן — כמה גרסאות דמו (fizika, משתנים, "אולטימטיבי") בתוך `apps/`, ועמוד ראשי ב-`index.html`.
+### Drone & cable physics simulation
 
-## English
+![Status](https://img.shields.io/badge/Status-Prototype-94a3b8?style=flat-square)
+![License](https://img.shields.io/badge/License-MIT-blue?style=flat-square)
 
-Browser-based drone & cable physics simulation, with several demo variants (physics, variables, "ultimate") under `apps/`, and a main landing page at `index.html`.
+</div>
 
-## License
+---
+
+## 🎯 מה זה
+
+סימולציית פיזיקה בדפדפן לרחפן קשור בכבל — כמה גרסאות דמו (פיזיקה, משתנים, גרסה מתקדמת) לבדיקת התנהגות בתרחישים שונים.
+
+## 🛠️ טכנולוגיה
+
+`HTML5` · `JavaScript` · `Physics Simulation`
+
+## 📦 הרצה
+
+פתח `index.html` בדפדפן (אין צורך בשרת, אלא אם צוין אחרת).
+
+## 📄 רישיון
 
 MIT © 2026 [David Patlas](https://github.com/DavidPatlas-AI)
